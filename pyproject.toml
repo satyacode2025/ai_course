@@ -1,0 +1,25 @@
+[project]
+name = "ai-course"
+version = "0.1.0"
+description = "AI Course — local LLM lessons built notebook-first with nbdev"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-ollama",
+    "langchain-chroma",
+    "langchain-core",
+    "chromadb",
+    "pypdf",
+    "nbdev",
+    "fastapi",
+    "uvicorn[standard]",
+    "python-fasthtml",
+    "httpx",
+    "pywebview",
+    "pydantic>=2",
+    "jupyter",
+]
+
+[tool.uv]
+
+[dependency-groups]
+dev = []

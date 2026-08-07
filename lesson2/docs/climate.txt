@@ -1,0 +1,13 @@
+Ocean Acidification
+
+Ocean acidification is the ongoing decrease in pH of Earth's oceans caused by the uptake of carbon
+dioxide (CO2) from the atmosphere. When CO2 dissolves in seawater it forms carbonic acid (H2CO3),
+which dissociates into bicarbonate and hydrogen ions, lowering the ocean pH.
+
+Since the Industrial Revolution began around 1750, the average pH of the ocean surface has dropped
+from approximately 8.2 to 8.1. This may seem like a small change, but pH is a logarithmic scale,
+meaning this represents roughly a 26% increase in ocean acidity.
+
+Coral reefs are particularly vulnerable because they rely on calcium carbonate (CaCO3) to build
+their skeletons. Acidic water dissolves CaCO3, weakening coral structures and threatening the
+ecosystems that depend on them.

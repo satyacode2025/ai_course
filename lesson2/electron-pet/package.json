@@ -1,0 +1,23 @@
+{
+  "name": "hippo-pet",
+  "version": "2.0.0",
+  "description": "Hippo — an animated RAG-powered desktop pet",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.aicourse.hippopet",
+    "productName": "Hippo Pet",
+    "win": {
+      "target": "nsis",
+      "icon": "assets/hippo.ico"
+    },
+    "files": ["main.js", "src/**/*", "assets/**/*"]
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Body/head -->
+  <ellipse cx="24" cy="28" rx="18" ry="14" fill="#6b5b95"/>
+  <!-- Top of head dome -->
+  <ellipse cx="24" cy="20" rx="14" ry="10" fill="#6b5b95"/>
+  <!-- Ears -->
+  <ellipse cx="10" cy="16" rx="5" ry="6" fill="#6b5b95"/>
+  <ellipse cx="38" cy="16" rx="5" ry="6" fill="#6b5b95"/>
+  <!-- Ear inner -->
+  <ellipse cx="10" cy="16" rx="3" ry="4" fill="#9b89b8"/>
+  <ellipse cx="38" cy="16" rx="3" ry="4" fill="#9b89b8"/>
+  <!-- Muzzle -->
+  <ellipse cx="24" cy="33" rx="10" ry="7" fill="#9b89b8"/>
+  <!-- Nostrils -->
+  <ellipse cx="21" cy="31" rx="2" ry="1.5" fill="#6b5b95"/>
+  <ellipse cx="27" cy="31" rx="2" ry="1.5" fill="#6b5b95"/>
+  <!-- Eyes -->
+  <ellipse cx="18" cy="21" rx="3" ry="3.5" fill="#f5f3fa"/>
+  <ellipse cx="30" cy="21" rx="3" ry="3.5" fill="#f5f3fa"/>
+  <circle cx="18.5" cy="21.5" r="1.8" fill="#3a2d5c"/>
+  <circle cx="30.5" cy="21.5" r="1.8" fill="#3a2d5c"/>
+  <!-- Eye shine -->
+  <circle cx="19" cy="20.5" r="0.6" fill="#ffffff"/>
+  <circle cx="31" cy="20.5" r="0.6" fill="#ffffff"/>
+  <!-- Smile -->
+  <path d="M17 37 Q24 42 31 37" stroke="#f5f3fa" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</svg>

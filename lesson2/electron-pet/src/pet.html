@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hippo Pet</title>
+  <link rel="stylesheet" href="pet.css" />
+</head>
+<body>
+  <div id="pet-wrap" title="Click to chat!">
+    <!-- Animated hippo SVG sprite -->
+    <svg id="hippo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+      <!-- Body -->
+      <ellipse cx="50" cy="62" rx="36" ry="28" fill="#7b6ba8"/>
+      <!-- Head -->
+      <ellipse cx="50" cy="40" rx="32" ry="26" fill="#8b7db8"/>
+      <!-- Left ear -->
+      <ellipse id="ear-left" cx="22" cy="20" rx="9" ry="7" fill="#7b6ba8" transform-origin="22 20"/>
+      <!-- Right ear -->
+      <ellipse id="ear-right" cx="78" cy="20" rx="9" ry="7" fill="#7b6ba8" transform-origin="78 20"/>
+      <!-- Ear inner left -->
+      <ellipse cx="22" cy="20" rx="5" ry="4" fill="#c9b8e8"/>
+      <!-- Ear inner right -->
+      <ellipse cx="78" cy="20" rx="5" ry="4" fill="#c9b8e8"/>
+      <!-- Eyes white -->
+      <ellipse cx="37" cy="36" rx="8" ry="8" fill="white"/>
+      <ellipse cx="63" cy="36" rx="8" ry="8" fill="white"/>
+      <!-- Pupils -->
+      <circle id="pupil-left"  cx="38" cy="37" r="4" fill="#2d1b5a"/>
+      <circle id="pupil-right" cx="64" cy="37" r="4" fill="#2d1b5a"/>
+      <!-- Eye shine -->
+      <circle cx="40" cy="35" r="1.5" fill="white"/>
+      <circle cx="66" cy="35" r="1.5" fill="white"/>
+      <!-- Eyelids (for blink) -->
+      <ellipse id="lid-left"  cx="37" cy="36" rx="8" ry="0" fill="#8b7db8"/>
+      <ellipse id="lid-right" cx="63" cy="36" rx="8" ry="0" fill="#8b7db8"/>
+      <!-- Snout -->
+      <ellipse cx="50" cy="54" rx="18" ry="12" fill="#9d8fc8"/>
+      <!-- Nostrils -->
+      <ellipse cx="43" cy="53" rx="4" ry="3" fill="#5a4a8a"/>
+      <ellipse cx="57" cy="53" rx="4" ry="3" fill="#5a4a8a"/>
+      <!-- Smile -->
+      <path d="M 38 60 Q 50 68 62 60" stroke="#5a4a8a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </svg>
+    <!-- Speech bubble hint -->
+    <div id="hint">Ask me!</div>
+  </div>
+
+  <script src="pet.js"></script>
+</body>
+</html>

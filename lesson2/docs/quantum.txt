@@ -1,0 +1,12 @@
+Quantum Entanglement
+
+Quantum entanglement is a phenomenon where two or more particles become correlated in such a way
+that the quantum state of each particle cannot be described independently of the others, even when
+separated by large distances.
+
+Albert Einstein famously called this "spooky action at a distance" and believed it implied quantum
+mechanics was incomplete. However, Bell's theorem (1964) and subsequent experiments by Alain Aspect
+in 1982 confirmed that entanglement is real and violates classical local realism.
+
+Entanglement is a core resource in quantum computing, quantum cryptography (e.g. QKD), and
+quantum teleportation — the transfer of quantum states between distant locations.
